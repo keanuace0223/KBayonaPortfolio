@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Keanu Ace D. Bayona — OBS Operator, Live Director, Esports Caster & IT Developer. Specializing in live broadcast production, esports events, and software development.">
+    <meta name="keywords" content="Keanu Bayona, OBS Operator, Live Director, Esports Caster, IT Developer, Portfolio">
+    <meta name="author" content="Keanu Ace D. Bayona">
+    <title>Keanu Ace D. Bayona | Live Director & IT Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ====== NAVBAR ====== -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">KEANU<span>.dev</span></a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- ====== HERO SECTION ====== -->
+    <section id="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-container">
+            <div class="hero-image">
+                <img src="Assets/Keanu.png" alt="Keanu Ace D. Bayona portrait">
+            </div>
+            <div class="hero-content">
+                <h1>
+                    Hi, I'm<br>
+                    <span class="gradient-text">Keanu Ace</span>
+                </h1>
+                <div class="typing-wrapper">
+                    <span id="typed-text"></span><span class="typing-cursor"></span>
+                </div>
+                <p class="hero-bio">
+                    Bringing esports events to life through broadcast production, live direction, and creative tech — one stream at a time.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ====== ABOUT SECTION ====== -->
+    <section id="about">
+        <div class="section reveal-element">
+            <div class="section-header">
+                <h2>About <span class="gradient-text">Me</span></h2>
+                <p>A glimpse into who I am and what I do</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-element">
+                    <div class="about-image">
+                        <img src="Assets/Keanu.png" alt="Keanu Ace D. Bayona">
+                    </div>
+                </div>
+                <div class="about-text reveal-element">
+                    <p>
+                        I'm Keanu Ace D. Bayona — a broadcast production specialist and IT developer from Dasmariñas City, Cavite. 
+                        My world revolves around live esports production, where I handle everything from OBS operation and live direction 
+                        to on-air casting. I've worked behind the scenes at tournaments for some of the biggest brands in Philippine esports.
+                    </p>
+                    <p>
+                        Beyond the broadcast booth, I build software — from mobile apps with React Native to full-stack web solutions. 
+                        I thrive where technology meets live entertainment, creating seamless experiences for both the audience and the crew.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="skill-tag reveal-element">OBS Studio</span>
+                        <span class="skill-tag reveal-element">Live Direction</span>
+                        <span class="skill-tag reveal-element">Overlay Design</span>
+                        <span class="skill-tag reveal-element">Casting</span>
+                        <span class="skill-tag reveal-element">React Native</span>
+                        <span class="skill-tag reveal-element">JavaScript</span>
+                        <span class="skill-tag reveal-element">Python</span>
+                        <span class="skill-tag reveal-element">SQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ====== EXPERIENCE SECTION ====== -->
+    <section id="experience">
+        <div class="section">
+            <div class="section-header reveal-element">
+                <h2>Work <span class="gradient-text">Experience</span></h2>
+                <p>My journey in esports production and broadcasting</p>
+            </div>
+            <div class="timeline">
+                <!-- BND Pro League -->
+                <div class="timeline-item reveal-element">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-logo dark-bg">
+                        <img src="Assets/BND.png" alt="BND Pro League logo">
+                    </div>
+                    <div class="timeline-card">
+                        <span class="company">BND Pro League Productions</span>
+                        <h3>OBS Operator & Technical Director</h3>
+                        <span class="date"><i class="fa-regular fa-calendar"></i> 2023 – Present</span>
+                        <ul>
+                            <li>Operate and manage OBS Studio for live esports broadcasts, ensuring seamless scene transitions and overlay displays.</li>
+                            <li>Coordinate with production teams to execute multi-camera live direction for professional-grade tournament streams.</li>
+                            <li>Design and implement custom broadcast overlays and visual packages for league events.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- JBL Philippines -->
+                <div class="timeline-item reveal-element">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-logo">
+                        <img src="Assets/JBL.png" alt="JBL Philippines logo">
+                    </div>
+                    <div class="timeline-card">
+                        <span class="company">JBL Philippines</span>
+                        <h3>Live Director & OBS Operator</h3>
+                        <span class="date"><i class="fa-regular fa-calendar"></i> Freelance — Audio Playground MLBB Tournament</span>
+                        <ul>
+                            <li>Directed live broadcast production for JBL's Audio Playground MLBB Tournament event.</li>
+                            <li>Managed real-time scene switching, replay integration, and broadcast flow as the primary OBS operator.</li>
+                            <li>Ensured broadcast quality met sponsor and brand standards for JBL Philippines.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- SM Camanava -->
+                <div class="timeline-item reveal-element">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-logo">
+                        <img src="Assets/SM.png" alt="SM Camanava logo">
+                    </div>
+                    <div class="timeline-card">
+                        <span class="company">SM Camanava</span>
+                        <h3>Live Director & Caster</h3>
+                        <span class="date"><i class="fa-regular fa-calendar"></i> Freelance — SM Camanava MLBB Tournament</span>
+                        <ul>
+                            <li>Served as both live director and on-air caster for the SM Camanava MLBB Tournament.</li>
+                            <li>Delivered play-by-play and color commentary while managing broadcast direction simultaneously.</li>
+                            <li>Handled end-to-end production from pre-show setup to post-match highlights.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ====== PROJECTS SECTION ====== -->
+    <section id="projects">
+        <div class="section">
+            <div class="section-header reveal-element">
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p>Things I've built with code and creativity</p>
+            </div>
+            <div class="projects-grid">
+                <!-- SilangEmergency -->
+                <div class="project-card reveal-element">
+                    <div class="project-tech">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Expo</span>
+                        <span class="tech-tag">Supabase</span>
+                    </div>
+                    <h3>SilangEmergency</h3>
+                    <p>A geolocation-based emergency response mobile application designed to connect users with nearby emergency services in real-time. Built with React Native and powered by Supabase for instant data sync.</p>
+                </div>
+
+                <!-- Employee Management -->
+                <div class="project-card reveal-element">
+                    <div class="project-tech">
+                        <span class="tech-tag">C#</span>
+                        <span class="tech-tag">.NET</span>
+                        <span class="tech-tag">MS SQL Server</span>
+                    </div>
+                    <h3>Employee Management & Payroll System</h3>
+                    <p>A comprehensive desktop payroll application featuring automated pay slip generation, employee record management, tax computation, and attendance tracking for small to mid-size businesses.</p>
+                </div>
+
+                <!-- One Piece -->
+                <div class="project-card reveal-element">
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">SCSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">jQuery</span>
+                    </div>
+                    <h3>One Piece Fandom Web Portal</h3>
+                    <p>A responsive fan site for the One Piece anime/manga universe, featuring animated splash screens, interactive character sliders, episode guides, and a rich media gallery with smooth transitions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ====== SKILLS SECTION ====== -->
+    <section id="skills">
+        <div class="section">
+            <div class="section-header reveal-element">
+                <h2>My <span class="gradient-text">Skills</span></h2>
+                <p>Tools and technologies I work with every day</p>
+            </div>
+            <div class="skills-container">
+                <!-- Broadcast & Production -->
+                <div class="skills-category reveal-element">
+                    <h3><i class="fa-solid fa-broadcast-tower"></i> Broadcast & Production</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="fa-solid fa-desktop"></i>
+                            <span>OBS Studio</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-solid fa-clapperboard"></i>
+                            <span>Live Direction</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <span>Overlay Design</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-solid fa-video"></i>
+                            <span>Camera Direction</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-solid fa-diagram-project"></i>
+                            <span>Stream Flow</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-solid fa-microphone"></i>
+                            <span>Casting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming & Dev Tools -->
+                <div class="skills-category reveal-element">
+                    <h3><i class="fa-solid fa-code"></i> Programming & Dev Tools</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="fa-brands fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-brands fa-react"></i>
+                            <span>React Native</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-brands fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-solid fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-brands fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span>Supabase</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-solid fa-code"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                            <span>Expo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ====== CONTACT SECTION ====== -->
+    <section id="contact">
+        <div class="section">
+            <div class="section-header reveal-element">
+                <h2>Get In <span class="gradient-text">Touch</span></h2>
+                <p>Let's work together on your next project</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info reveal-element">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:keanuacebayona@gmail.com">keanuacebayona@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>09940992213</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Dasmariñas City, Cavite</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form reveal-element" id="contact-form">
+                    <input type="text" id="contact-name" name="name" placeholder="Your Name" required>
+                    <input type="email" id="contact-email" name="email" placeholder="Your Email" required>
+                    <textarea id="contact-message" name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-primary">
+                        <i class="fa-solid fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <p>&copy; 2025 <span class="gradient-text">Keanu Ace D. Bayona</span>. All rights reserved.</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
