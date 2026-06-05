@@ -31,8 +31,17 @@ A fully responsive, single-page portfolio website built with pure HTML, CSS, and
     ├── Keanu.png     ← Portrait photo
     ├── BND.png       ← BND Pro League logo
     ├── JBL.png       ← JBL Philippines logo
-    └── SM.png        ← SM Camanava logo
+    ├── SM.png        ← SM Camanava logo
+    └── Teencare.png  ← Mindset and Life Skills Tutor Teen Care logo
 ```
+
+---
+
+## 🖼️ Asset Handling Notes
+
+- **Keanu.png** — Displayed as the hero portrait and about section image.
+- **BND.png**, **JBL.png**, **SM.png** — Displayed inside dark rounded glassmorphism cards with a subtle violet glow on hover.
+- **Teencare.png** — Display inside a dark rounded glassmorphism card with a subtle violet glow on hover, consistent with the other timeline logo cards.
 
 ---
 

@@ -432,6 +432,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  background: rgba(18, 18, 26, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(108, 99, 255, 0.15);
+  padding: 4px;
+  transition: all 0.3s ease;
 }
 
 .timeline-logo img {
@@ -440,9 +446,9 @@ body {
   object-fit: contain;
 }
 
-.timeline-logo.dark-bg {
-  background: #12121a;
-  padding: 4px;
+.timeline-logo:hover {
+  border-color: rgba(108, 99, 255, 0.45);
+  box-shadow: 0 0 12px rgba(108, 99, 255, 0.45);
 }
 
 .timeline-card {
