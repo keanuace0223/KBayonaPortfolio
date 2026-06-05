@@ -252,26 +252,115 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ──────────────────────────────────────────
-  // 7. CONTACT FORM MAILTO
+  // 7. TOAST NOTIFICATION UTILITY
+  // ──────────────────────────────────────────
+  const toastContainer = document.getElementById('toast-container');
+
+  const showToast = (message, type = 'success') => {
+    if (!toastContainer) return;
+
+    const toast = document.createElement('div');
+    toast.className = `toast toast-${type}`;
+
+    // Select icon based on toast type
+    let iconClass = 'fa-circle-check';
+    if (type === 'error') iconClass = 'fa-circle-xmark';
+    if (type === 'info') iconClass = 'fa-circle-info';
+
+    toast.innerHTML = `
+      <div class="toast-icon"><i class="fa-solid ${iconClass}"></i></div>
+      <div class="toast-message">${message}</div>
+    `;
+
+    toastContainer.appendChild(toast);
+
+    // Auto-remove after 4 seconds
+    const removeTimeout = setTimeout(() => {
+      toast.classList.add('fade-out');
+      toast.addEventListener('animationend', () => {
+        toast.remove();
+      });
+    }, 4000);
+
+    // Allow user to click to dismiss
+    toast.addEventListener('click', () => {
+      clearTimeout(removeTimeout);
+      toast.classList.add('fade-out');
+      toast.addEventListener('animationend', () => {
+        toast.remove();
+      });
+    });
+  };
+
+  // ──────────────────────────────────────────
+  // 8. CONTACT FORM SUBMISSION (Web3Forms)
   // ──────────────────────────────────────────
   const contactForm = document.getElementById('contact-form');
+  const WEB3FORMS_ACCESS_KEY = 'a4d5858b-c35f-485f-b42f-cd0515e00e97';
 
   if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
 
-      // Collect field values
-      const name    = contactForm.querySelector('[name="name"]')?.value    || '';
-      const email   = contactForm.querySelector('[name="email"]')?.value   || '';
-      const message = contactForm.querySelector('[name="message"]')?.value || '';
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const nameVal = contactForm.querySelector('#contact-name')?.value || '';
+      const emailVal = contactForm.querySelector('#contact-email')?.value || '';
+      const messageVal = contactForm.querySelector('#contact-message')?.value || '';
 
-      // Build mailto link
-      const subject = encodeURIComponent(`Portfolio Contact from ${name}`);
-      const body    = encodeURIComponent(
-        `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
-      );
+      // Backup mailto fallback if access key is not set (failsafe)
+      if (!WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY === 'YOUR_ACCESS_KEY_HERE') {
+        showToast('Demo Mode: Launching mail client...', 'info');
+        
+        const subject = encodeURIComponent(`Portfolio Contact from ${nameVal}`);
+        const body = encodeURIComponent(`Name: ${nameVal}\nEmail: ${emailVal}\n\nMessage:\n${messageVal}`);
+        
+        setTimeout(() => {
+          window.location.href = `mailto:keanuacebayona@gmail.com?subject=${subject}&body=${body}`;
+        }, 1500);
+        return;
+      }
 
-      window.location.href = `mailto:keanuacebayona@gmail.com?subject=${subject}&body=${body}`;
+      // Save original button content
+      const originalBtnHtml = submitBtn.innerHTML;
+
+      // Set loading state
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Sending...`;
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_ACCESS_KEY,
+            name: nameVal,
+            email: emailVal,
+            message: messageVal,
+            subject: `New Portfolio Message from ${nameVal}`,
+            from_name: 'Keanu Portfolio'
+          })
+        });
+
+        const result = await response.json();
+
+        if (response.status === 200 && result.success) {
+          showToast('Message sent successfully! I will get back to you soon.', 'success');
+          contactForm.reset();
+        } else {
+          console.error('Web3Forms Error:', result);
+          showToast(result.message || 'Failed to send message. Please try again.', 'error');
+        }
+      } catch (err) {
+        console.error('Submission Network Error:', err);
+        showToast('Network error. Please check your connection and try again.', 'error');
+      } finally {
+        // Restore button state
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHtml;
+      }
     });
   }
 
